@@ -40,7 +40,7 @@ blockchain-certificate-verification/
 │       ├── certificate_original.txt       # Fictional certificate used for registration
 │       └── certificate_modified.txt       # Same text with one character changed
 ├── report/
-│   └── blockchain_technical_report.pdf    # 5-page technical report (Appendix B)
+│   └── blockchain_technical_report.pdf    # 4-page technical report (Appendix B)
 └── screenshots/
     ├── 01-contract-code.png
     ├── 02-successful-compilation.png
