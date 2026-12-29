@@ -1,0 +1,12 @@
+# Keep binary files untouched (never apply line-ending conversion)
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+
+# Keep source and text files with LF line endings
+*.sol text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+.gitattributes text eol=lf
